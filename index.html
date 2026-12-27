@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rizq Delivery: issiq ovqat yetkazib berish</title>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@700;900&family=Onest:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#bosh"><img src="img/anor.png" alt="">Rizq</a>
+  <button id="burger" aria-label="Menyuni ochish" aria-expanded="false">☰</button>
+  <nav id="nav"><a href="#menyu">Menyu</a><a href="#tartib">Qanday buyurtma beriladi</a><a href="#katta">Katta buyurtma</a><a href="#aloqa">Aloqa</a><a class="btn" href="#savat">Savat <b id="count">0</b></a></nav>
+</header>
+<main>
+<section id="bosh" class="hero">
+  <div>
+    <h1>Uy ta’mi, issiq holda eshigingizgacha</h1>
+    <p>Har bir taom 35 000 so‘m. Non, salat va suv narx ichida.</p>
+    <a class="btn" href="#menyu">Taom tanlash</a> <a class="btn line" href="tel:+998983330180">Qo‘ng‘iroq qilish</a>
+  </div>
+  <img class="anor" src="img/anor.png" alt="Rizq anor belgisi">
+</section>
+
+<section id="afzal"><div class="cols">
+  <div><h3>Yagona narx</h3><p>Istalgan taom 35 000 so‘m, hisoblash oson.</p></div>
+  <div><h3>To‘liq tushlik</h3><p>Taom bilan birga non, salat va suv keladi.</p></div>
+  <div><h3>100% halol</h3><p>Barcha taomlarimiz halol.</p></div>
+</div></section>
+
+<section id="menyu">
+  <h2>Menyu</h2>
+  <div class="filters"><button class="on" data-f="all">Hammasi</button><button data-f="gosht">Go‘shtli taomlar</button><button data-f="milliy">Milliy taomlar</button></div>
+  <div id="list" class="menu"></div>
+</section>
+
+<section id="tanlov" class="hero">
+  <div><h2>Nima yeyishni bilmayapsizmi?</h2><p>Tugmani bosing, biz bitta taom tavsiya qilamiz.</p><button class="btn" id="random">Taom tanlab ber</button></div>
+  <div class="pick" aria-live="polite"><img id="pImg" src="img/osh.webp" alt=""><h3 id="pName">To‘y palovi</h3><button class="btn line" id="pAdd">Savatga qo‘shish</button></div>
+</section>
+
+<section id="set">
+  <h2>35 000 so‘mga nima kiradi?</h2>
+  <ul class="set"><li>Asosiy taom</li><li>Non</li><li>Salat</li><li>Suv</li></ul>
+</section>
+
+<section id="tartib">
+  <h2>Qanday buyurtma beriladi</h2>
+  <ol class="cols">
+    <li><h3>Tanlang</h3><p>Menyudan taomlarni savatga qo‘shing.</p></li>
+    <li><h3>Yuboring</h3><p>Buyurtma matnini nusxalab, Telegram botga yuboring yoki qo‘ng‘iroq qiling.</p></li>
+    <li><h3>Qabul qiling</h3><p>Operator tasdiqlaydi, kuryer yetkazadi.</p></li>
+  </ol>
+</section>
+
+<section id="savat">
+  <h2>Savat</h2>
+  <div class="box">
+    <ul id="cart"></ul>
+    <p class="total">Jami: <b id="total">0 so‘m</b></p>
+    <label>Manzil<input id="addr" placeholder="Tuman, ko‘cha, uy" autocomplete="street-address"></label>
+    <label>Telefon<input id="tel" type="tel" placeholder="+998" autocomplete="tel"></label>
+    <button class="btn" id="send">Matnni nusxalab, Telegramni ochish</button>
+    <p id="msg" role="status"></p>
+    <textarea id="out" rows="6" hidden readonly></textarea>
+  </div>
+</section>
+
+<section id="katta">
+  <h2>Ofis va tadbirlar uchun</h2>
+  <p>Necha kishiga kerakligini kiriting, summani darhol ko‘ring.</p>
+  <label class="small">Kishi soni<input id="people" type="number" min="1" value="20"></label>
+  <p class="total" id="bulk"></p>
+  <a class="btn" href="tel:+998983330180">Kelishish uchun qo‘ng‘iroq qilish</a>
+</section>
+
+<section id="halol"><div class="seal">HALOL<small>100%</small></div><div><h2>Halol va toza</h2><p>Tarkib yoki allergiya bo‘yicha savolingiz bo‘lsa, buyurtmadan oldin operatordan so‘rang.</p></div></section>
+
+<section id="yetkazish">
+  <h2>Yetkazish va to‘lov</h2>
+  <div class="cols"><div><h3>Hudud</h3><p>Manzilingizga yetkazish mumkinligini operator aytadi.</p></div><div><h3>Vaqt va narx</h3><p>Yetkazish vaqti va haqi buyurtma tasdiqlanayotganda aytiladi.</p></div><div><h3>To‘lov</h3><p>To‘lov usulini operator bilan kelishasiz.</p></div></div>
+</section>
+
+<section id="savol">
+  <h2>Ko‘p beriladigan savollar</h2>
+  <details><summary>Bonus uchun alohida to‘lanadimi?</summary><p>Yo‘q. Non, salat va suv taom narxiga kiradi.</p></details>
+  <details><summary>Bir nechta xil taom olsam bo‘ladimi?</summary><p>Ha, savatga istagancha turli taom qo‘shing.</p></details>
+  <details><summary>Savat buyurtmani o‘zi yuboradimi?</summary><p>Yo‘q. U tayyor matn tuzadi, siz uni botga yuborasiz.</p></details>
+</section>
+
+<section id="aloqa">
+  <h2>Aloqa</h2>
+  <a class="phone" href="tel:+998983330180">+998 98 333 01 80</a>
+  <p><a class="btn" href="https://t.me/rizq_delivery_bot" target="_blank" rel="noopener">Telegram bot</a> <a class="btn line" href="https://instagram.com/rizq_delivery" target="_blank" rel="noopener">Instagram</a></p>
+</section>
+</main>
+<footer>© <span id="year"></span> Rizq Delivery</footer>
+<script src="script.js"></script>
+</body>
+</html>
